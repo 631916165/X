@@ -1,0 +1,27 @@
+{
+  "name": "prop-firm-system",
+  "version": "1.0.0",
+  "description": "Prop Firm Management System with Vue3 and MySQL",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"cnpm run server\" \"cnpm run client\"",
+    "server": "cd backend && cnpm run dev",
+    "client": "cd frontend && cnpm run dev",
+    "install-all": "cnpm install && cd backend && cnpm install && cd ../frontend && cnpm install",
+    "init-db": "node init-database.js"
+  },
+  "keywords": [
+    "prop-firm",
+    "vue3",
+    "mysql",
+    "trading"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
